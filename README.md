@@ -1,55 +1,166 @@
 # Hi 👋, I'm Sanjai Kumar
 
-### Full Stack Developer | AI Engineer
+### 🚀 Full Stack Developer | AI Engineer
 
 <img align="right" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-- 🔭 Building AI-powered applications
-- 🌱 Learning LangGraph & AI Agents
-- 💬 Ask me about React, Node.js, Python, RAG
-- 📫 Reach me: r.m.sanjai95@gmail.com
+Building production-ready AI applications, RAG systems, intelligent automation solutions, and scalable full-stack platforms.
+
+* 🔭 Currently building AI-powered enterprise solutions
+* 🌱 Exploring LangGraph, AI Agents, and Multi-Agent Systems
+* 💬 Ask me about React, Node.js, Python, RAG, LangChain, and LangGraph
+* 📫 Reach me: **[r.m.sanjai95@gmail.com](mailto:r.m.sanjai95@gmail.com)**
+* 🎯 Focused on Full Stack Development, AI Engineering, and Enterprise Automation
 
 ---
 
 ## 🚀 Tech Stack
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=react,nodejs,python,mongodb,postgresql,js,java,git,github,docker,vscode" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,python,mongodb,postgresql,js,java,git,github,docker,vscode,firebase" />
 </p>
 
 ---
 
 ## 🏆 Featured Projects
 
-### 🧠 CTRE - Cognitive Ticket Resolution Engine
-Enterprise AI-powered ticket resolution platform.
+### 🧠 Reusable RAG System
+
+Built a reusable Retrieval-Augmented Generation (RAG) platform supporting semantic search, vector search, document ingestion, and intelligent question answering across multiple knowledge bases.
+
+**Tech Stack:** Python, LangChain, Vector Database, LLM APIs, RAG
+
+---
 
 ### 📚 AI Project Hub
-RAG-powered document intelligence platform.
+
+RAG-powered document intelligence platform that enables users to upload documents and retrieve contextual answers using vector search and LLMs.
+
+**Tech Stack:** React, Node.js, Convex, LLM APIs
+
+---
 
 ### 💬 Campus Connect
-Real-time networking and chat platform.
+
+Real-time networking and communication platform for students featuring authentication, profile management, and instant messaging.
+
+**Tech Stack:** React, Node.js, Firebase, JWT, WebSockets
+
+---
+
+### 🤖 Aluminium AI
+
+AI-powered mobile application for aluminium property prediction and analysis using machine learning models with Flask backend and React Native frontend.
+
+**Tech Stack:** Python, Flask, Machine Learning, React Native
+
+---
+
+### 🔍 OCR Microservice
+
+Document extraction and OCR service capable of processing PDFs, images, and web content using PaddleOCR and FastAPI.
+
+**Tech Stack:** Python, FastAPI, PaddleOCR
+
+---
+
+## 🛠️ Skills
+
+### Frontend
+
+* React.js
+* Next.js
+* React Native
+* Bootstrap
+* HTML5
+* CSS3
+* JavaScript (ES6+)
+
+### Backend
+
+* Node.js
+* Express.js
+* Python
+* Flask
+* REST APIs
+* WebSockets
+* JWT Authentication
+
+### AI & Automation
+
+* Retrieval-Augmented Generation (RAG)
+* LangChain
+* LangGraph
+* LLM Integration
+* Vector Search
+* Semantic Search
+* AI Agents
+* OCR Systems
+
+### Databases
+
+* MongoDB
+* PostgreSQL
+* MySQL
+* Firebase Firestore
+
+### Tools & Platforms
+
+* Git
+* GitHub
+* Docker
+* Vercel
+* Render
+* Firebase
+* VS Code
 
 ---
 
 ## 📊 GitHub Stats
 
-![Sanjai's GitHub stats](https://github-readme-stats.vercel.app/api?username=stackDeveloper95&show_icons=true)
+![Sanjai's GitHub stats](https://github-readme-stats.vercel.app/api?username=stackDeveloper95\&show_icons=true\&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=stackDeveloper95&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=stackDeveloper95\&layout=compact\&theme=tokyonight)
 
 ---
 
 ## 🔥 GitHub Streak
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=stackDeveloper95)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=stackDeveloper95\&theme=tokyonight)
+
+---
+
+## 📈 Current Focus
+
+* AI Agents & Multi-Agent Systems
+* LangGraph Workflows
+* Enterprise AI Solutions
+* Full Stack SaaS Applications
+* RAG Architectures
+* Vector Databases
+* LLM-Powered Automation
+
+---
+
+## 🏅 Achievements
+
+* 💡 Built multiple AI-powered applications
+* 🚀 Full Stack Developer Intern
+* 🧠 400+ DSA Problems Solved
+* 📚 Experience with Production RAG Systems
+* 🔍 Developed OCR and Document Intelligence Solutions
+* ⚡ Built Real-Time Applications using WebSockets
 
 ---
 
 ## 🌐 Connect With Me
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue)](YOUR_PORTFOLIO_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge)](https://portfolio-n37q9od8w-sanjai-kumars-projects-0ed001d6.vercel.app/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](YOUR_LINKEDIN_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge)](https://github.com/stackDeveloper95)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black)](https://github.com/stackDeveloper95)
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge)](mailto:r.m.sanjai95@gmail.com)
+
+---
+
+⭐ Always interested in building innovative AI solutions, scalable backend systems, and modern full-stack applications.
